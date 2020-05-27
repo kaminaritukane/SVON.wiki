@@ -12,6 +12,7 @@ Briefly, in SVO, we seperate the whole space into small grids just like in typic
 In SVO, the data for each level of the tree are usually compacted together and stored in Morton Code order in memory. Nodes from each level of the octree are stored in theire own arry, and the leaf nodes are stored in a separate array of 64-bit values.
 
 Following figure privides a high-level illustration of how the data in SVO are arranged.
+![svo](https://user-images.githubusercontent.com/3223585/82974415-89319080-a00c-11ea-82d4-a6bc2ff8cdcc.png)
 
 
 Simple illustration of the arrangement of the nodes in a Sparse Voxel Octree. Each occupied node in a layer has eight children in the layer below it. The bottom-most layer maps directly onto the leaf node array. The leaf nodes, however, are not Octree nodes but simply a 64-bit integer representing a 4x4x4 voxel grid (also called subnode).
