@@ -94,7 +94,7 @@ Build Tree: 0.009 second
 
 1 Unit Pathfinding: 0.4 second
 
-Pathfinding can be run asynchroniously, and maximally supports 1000 units in 20~30 FPS. ( On John’s PC, where Mercuna support 200 Units )
+Pathfinding can be run asynchroniously, and maximally supports 1000 units in 20~30 FPS. ( While Mercuna support 200 Units )
 
 
 # To do
