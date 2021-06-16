@@ -9,7 +9,7 @@ Sparse Voxel Octree (SVO), which is a spatial structure used in graphics renderi
 # Theory
 Briefly, in SVO, we seperate the whole space into small grids just like in typical Octree. The difference is the way the data are stored in memory.
 
-In SVO, the data for each level of the tree are usually compacted together and stored in [Morton Code](https://en.wikipedia.org/wiki/Z-order_curve) order in memory. Nodes from each level of the octree are stored in theire own arry, and the leaf nodes are stored in a separate array of 64-bit values.
+In SVO, the data for each level of the tree are usually compacted together and stored in [Morton Code](https://en.wikipedia.org/wiki/Z-order_curve) order in memory. Nodes from each level of the octree are stored in theire own array, and the leaf nodes are stored in a separate array of 64-bit values.
 
 Following figure privides a high-level illustration of how the data in SVO are arranged.
 ![svo](https://user-images.githubusercontent.com/3223585/82974415-89319080-a00c-11ea-82d4-a6bc2ff8cdcc.png)
