@@ -60,7 +60,7 @@ And also, we found some bugs in UESVON and fixed them.
 
 
 # How to use SVON in Unity
-We wrote a SVON wrapper in C# and hided many detial about interaction with C++. So it’s very easy to use in Unity. We just need to do:
+We wrote a SVON wrapper in C# and hided many detail about interaction with C++. So it’s very easy to use in Unity. We just need to do:
 
 ## 1. Initialization SVON: 
 
