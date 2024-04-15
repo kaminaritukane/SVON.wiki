@@ -3,7 +3,7 @@ Many engines use Navigate Mesh for navigation, but it's only suitable for  scene
 
 Navigating in full three-dimensional environments where the agents are not constrained to the ground is quite a challenging problem space and is compounded when having to deal with very large, sparsely polulated volumes that have clusters of dense, complex regions.
 
-Sparse Voxel Octree (SVO), which is a spatial structure used in graphics rendering, is optimaized for handling large, sparsely polulated regions. And with A* search algorigthm, they can represent flight navigation that is required by our project.
+Sparse Voxel Octree (SVO), which is a spatial structure used in graphics rendering, is optimaized for handling large, sparsely polulated regions. And with A* search algorigthm, they can represent flight navigation that is required by our Unity project.
 
 
 # Theory
